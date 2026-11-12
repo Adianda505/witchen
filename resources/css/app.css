@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] {
+    display: none !important;
+}
+
+html.dark {
+    color-scheme: dark;
+}
+
+html {
+    transition: background-color 0.2s ease;
+}
